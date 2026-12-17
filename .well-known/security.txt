@@ -1,0 +1,17 @@
+Contact: mailto:hello@akpangroup.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://akpangroup.com/.well-known/security.txt
+
+# Akpan Holdings vulnerability disclosure
+#
+# Found a security issue in akpangroup.com or one of our services? Please email
+# the address above with a description, the steps to reproduce it, and the impact.
+# Put "SECURITY" in the subject line.
+#
+# We'll acknowledge your report within 5 working days and keep you updated until
+# it's fixed. Please give us a reasonable time to fix the issue before you disclose
+# it publicly, and don't access, change or delete data that isn't yours, run
+# denial-of-service tests or use social engineering.
+#
+# We won't take legal action against good-faith research that follows these rules.
